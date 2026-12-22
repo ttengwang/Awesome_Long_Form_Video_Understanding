@@ -255,6 +255,7 @@ This repository curates a collection of research works specifically focused on l
 * MVBench: A Comprehensive Multi-modal Video Understanding Benchmark, CVPR 2024.
 * How Good is my Video LMM? Complex Video Reasoning and Robustness Evaluation Suite for Video-LMMs, 2024
 * MLVU: A Comprehensive Benchmark for Multi-Task Long Video Understanding [Arxiv](https://arxiv.org/abs/2406.04264)
+* IVG-Bench: Interactive Visual Gym — Evaluating Visual Assistants with Simulated Human Users in Interactive Worlds, ICLR 2027 [Arxiv](https://arxiv.org/abs/2611.08286)
 
 ## TODO
 
